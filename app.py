@@ -12,7 +12,7 @@ def divide(a, b):
 
 @app.route("/")
 def home():
-    return jsonify({"status": "running", "message": "Deployed via Jenkins CI/CD!"})
+    return jsonify({"status": "running", "message": "Version 2 live!"})
 
 @app.route("/add/<int:a>/<int:b>")
 def add_route(a, b):
